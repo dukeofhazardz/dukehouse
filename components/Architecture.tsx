@@ -7,7 +7,7 @@ const Architecture = () => {
         <ContentWrapper>
             <div id="architecture" className="flex flex-col justify-start items-start mt-40 scroll-mt-40">
                 <p className="text-[10px] font-bold text-pretty text-white/55 uppercase tracking-widest mb-4">03 / Architecture</p>
-                <h1 className="uppercase text-5xl max-sm:text-3xl">The stack follows the operation.</h1>
+                <h2 className="uppercase text-5xl max-sm:text-3xl">The stack follows the operation.</h2>
 
                 <div className="flex flex-row gap-20 max-md:flex-col">
                     <div className="flex flex-col mt-10 w-1/2: max-md:w-full">

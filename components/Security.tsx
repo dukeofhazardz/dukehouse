@@ -7,7 +7,7 @@ const Security = () => {
         <ContentWrapper>
             <div className="flex flex-col justify-start items-start mt-40">
                 <p className="text-[10px] font-bold text-pretty text-white/55 uppercase tracking-widest mb-4">04 / Security and readiness</p>
-                <h1 className="uppercase text-5xl max-sm:text-3xl">Review the system before risk becomes operational.</h1>
+                <h2 className="uppercase text-5xl max-sm:text-3xl">Review the system before risk becomes operational.</h2>
                 <p className="uppercase text-xs text-pretty text-white/55 mt-4">We assess applications, APIs and cloud environments before they handle sensitive data, financial workflows or critical operations.</p>
 
                 <div className="grid grid-cols-2 mt-20 bg-white/25 p-px gap-[0.5px] box-border w-full h-full max-md:grid-cols-1">

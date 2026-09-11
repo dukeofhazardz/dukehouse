@@ -46,7 +46,7 @@ const Footer = () => {
                             </Link>
                         </div>
                         <div className="flex flex-col">
-                            <Link target='_blank' href="https://www.instagram.com/dukehouse.tech" className="text-white/55 text-sm mb-1">
+                            <Link target='noopener noreferrer' href="https://www.instagram.com/dukehouse.tech" className="text-white/55 text-sm mb-1">
                                 Instagram
                             </Link>
                             <Link href="#" className="text-white/55 text-sm mb-1">

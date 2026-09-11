@@ -12,7 +12,7 @@ const Navbar = () => {
             <ContentWrapper>
                 <div className="flex flex-row justify-between items-center">
                     <Link href="/">
-                        <Image src={Logo} alt="Logo" className="h-10 w-full" />
+                        <Image src={Logo} alt="Logo" className="h-10 w-full" priority />
                     </Link>
 
                     <div className="flex flex-row justify-center items-center gap-5 max-lg:hidden">

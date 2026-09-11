@@ -76,7 +76,7 @@ const Work = () => {
         <ContentWrapper>
             <div id="work" className="flex flex-col justify-start items-start mt-40 scroll-mt-40">
                 <p className="text-[10px] font-bold text-pretty text-white/55 uppercase tracking-widest mb-4">01 / Selected Work</p>
-                <h1 className="uppercase tefxt-5xl">Selected work.</h1>
+                <h2 className="uppercase tefxt-5xl">Selected work.</h2>
                 <p className="uppercase text-xs mt-4 text-white/55">Platforms for sports, commerce, energy, finance, education and public infrastructure.</p>
 
                 <div className="grid grid-cols-3 gap-3 mt-15 max-lg:grid-cols-2 max-md:grid-cols-1">
