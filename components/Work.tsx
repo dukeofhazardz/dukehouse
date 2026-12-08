@@ -36,39 +36,28 @@ export const selectedWorks = [
         siteUrl: "https://mentoring.zerotozenithmedia.com/",
         href: "https://mentoring.zerotozenithmedia.com/",
     },
-    // {
-    //     category: "AI DOCUMENT AUTOMATION",
-    //     title: "DocFlow AI",
-    //     description:
-    //         "An AI-powered document processing platform that automates extraction, validation and approval workflows.",
-    //     tags: ["AI", "Automation", "Enterprise"],
-    //     footer: "Global • Production",
-    //     cta: "View Platform",
-    //     siteUrl: "https://mykbee.vercel.app/",
-    //     href: "/work/docflow-ai",
-    // },
-    // {
-    //     category: "CLOUD OBSERVABILITY",
-    //     title: "CloudWatch Pro",
-    //     description:
-    //         "A cloud monitoring platform providing real-time metrics, logging, alerting and infrastructure insights.",
-    //     tags: ["Cloud", "DevOps", "Monitoring"],
-    //     footer: "AWS • Azure • GCP",
-    //     cta: "View Platform",
-    //     siteUrl: "https://mykbee.vercel.app/",
-    //     href: "/work/cloudwatch-pro",
-    // },
-    // {
-    //     category: "FINTECH PLATFORM",
-    //     title: "PayBridge",
-    //     description:
-    //         "A payment infrastructure platform enabling secure transactions, reconciliation and financial reporting.",
-    //     tags: ["FinTech", "Payments", "Security"],
-    //     footer: "PCI Compliant • Multi-Currency",
-    //     cta: "View Product",
-    //     siteUrl: "https://mykbee.vercel.app/",
-    //     href: "/work/paybridge",
-    // },
+        {
+        category: "LOGISTICS & BUSINESS SERVICES",
+        title: "JCNL",
+        description:
+            "A full redesign of the Jesrudeb@Connect Nigeria Limited website, bringing visa and tours, business services, cargo and freight, integrated farms, engineering and real estate together in one scalable platform — with hero carousels on every page and enquiries routed straight to the company's WhatsApp.",
+        tags: ["Next.js", "TypeScript", "Vercel"],
+        footer: "Abuja, Nigeria • In Continuous Operation",
+        cta: "View Live Platform",
+        siteUrl: "https://jesrudebconnect.com/",
+        href: "https://jesrudebconnect.com/",
+    },
+    {
+        category: "CHURCH & COMMUNITY PLATFORM",
+        title: "Forever Life and Grace Mission",
+        description:
+            "A church website for a growing Gwarinpa congregation — programme schedules shown in local time, an events calendar, sermons and the Watch and Pray outreach, prayer requests, volunteer and new-member sign-ups, and online giving toward the church building project.",
+        tags: ["Next.js", "TypeScript", "Vercel"],
+        footer: "Abuja, Nigeria • In Continuous Operation",
+        cta: "View Live Platform",
+        siteUrl: "https://foreverlifeandgracemission.com/",
+        href: "https://foreverlifeandgracemission.com/",
+    },
 ];
 
 const Work = () => {
